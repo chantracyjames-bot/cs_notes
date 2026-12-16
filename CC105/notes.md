@@ -104,7 +104,7 @@
 B) Concept and Characteristics of data processing types.
 - Data processing system
 	- core element of the information system
-	- directly elated to the computer
+	- directly related to the computer
 	- depends on the type of data processing
 	- how data is organized and accessed
 1. Batch processing system
@@ -222,7 +222,7 @@ B) Concept and Characteristics of data processing types.
 				- when a concept schema is changed, an external schema and application program are not affected
 			- Physical independence: 
 				- when an internal schema is changed, an external/conceptual schema and application program are not affected
-    4. Relationship between mapping and independence
+	4. Relationship between mapping and independence
 		-  Types of mapping
 			- External/conceptual mapping: 
 				- logical thought
@@ -247,7 +247,7 @@ B) Concept and Characteristics of data processing types.
 				- backup/restoration, monitoring of memory and performance on a regular basis
 			- Database standardization: 
 				- definition of a glossary and a domain, management of enterprise meta-data
-	2. Role of the data architect (DA
+	2. Role of the data architect (DA)
 		- establishes, models, and systemizes the policies and standards for data-related elements
 		- Roles of the DA
 			- Establishment of a data management system: 
