@@ -9,4 +9,4 @@ If you wish to read through my notes, [here](index.md) is the table of contents.
 
 If you want to have my repositories locally located onto your machines, i.e. download and access my files offline, follow this [guide](https://github.com/chantracyjames-bot/main/blob/main/guide.md).
 
-__Happy 1st month of this repository!!!__
+__Happy 4th month of this repository!!!__
